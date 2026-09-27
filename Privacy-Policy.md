@@ -50,5 +50,5 @@ If this policy changes, the updated version will be included with the App and th
 
 If you have questions about this privacy policy, please contact the developer through the support channel listed on the App's App Store page or mail to meet.gk@icloud.com
 
-##Disclaimer
+## Disclaimer
 This app is for personal wellness tracking and record-keeping only; it does not provide medical advice, diagnosis, or treatment, and, to the fullest extent permitted by applicable law, the developer is not liable for decisions or outcomes based on information entered into or displayed by the app. Consult a qualified healthcare professional about medical concerns.
