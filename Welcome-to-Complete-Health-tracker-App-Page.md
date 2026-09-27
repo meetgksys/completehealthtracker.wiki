@@ -48,3 +48,5 @@ Complete Health Tracker is built to be completely private:
 There are no ads, no subscriptions gating basic features, and no data-sharing fine print to worry about. It's a health log that works the way health data should: private, simple, and entirely under your control.
 
 Whether you're managing a feverish toddler through the night or just want one clean place to track your family's health habits, Complete Health Tracker keeps it organized — and keeps it private.
+
+This app is for personal wellness tracking and record-keeping only; it does not provide medical advice, diagnosis, or treatment, and, to the fullest extent permitted by applicable law, the developer is not liable for decisions or outcomes based on information entered into or displayed by the app. Consult a qualified healthcare professional about medical concerns.
